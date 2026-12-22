@@ -1,0 +1,12 @@
+data/
+*.zip
+models/*.keras
+models/*.h5
+models/*.pt
+logs/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+*.mp4
